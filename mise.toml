@@ -1,0 +1,7 @@
+[tools]
+node = "latest"
+pulumi = "latest"
+
+[env]
+OP_ACCOUNT = ""
+VAULT_UUID = ""

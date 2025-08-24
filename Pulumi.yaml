@@ -1,0 +1,11 @@
+name: onepassword-bug-repro
+description: Reproduction of the bug with 1Password secret being reset each time
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+    nodeargs: "--import tsx"
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: typescript

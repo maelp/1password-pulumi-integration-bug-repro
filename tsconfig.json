@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "allowJs": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "experimentalDecorators": true,
+    "pretty": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "lib": [
+      "ESNext",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "outDir": "${configDir}/dist",
+    "baseUrl": "${configDir}/",
+    "rootDir": "${configDir}/",
+    "paths": {
+      "@/*": [
+        "${configDir}/src/*"
+      ]
+    }
+  },
+  "include": [
+    "${configDir}/src/**/*.ts",
+    "${configDir}/src/**/*.tsx",
+    "${configDir}/scripts/**/*.ts",
+    "${configDir}/scripts/**/*.tsx",
+    "${configDir}/bin/**/*.ts",
+    "${configDir}/bin/**/*.tsx"
+  ],
+  "exclude": [
+    "${configDir}/node_modules",
+    "${configDir}/dist"
+  ]
+}
